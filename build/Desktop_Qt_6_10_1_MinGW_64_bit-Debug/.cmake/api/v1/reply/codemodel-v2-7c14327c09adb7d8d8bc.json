@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-c992fda1b4fe6e958ee2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Scoreboard",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Scoreboard::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Scoreboard-Debug-d137a980e89f5b4525a6.json",
+					"name" : "Scoreboard",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Scoreboard_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Scoreboard_autogen-Debug-9d798d33599a403fca5c.json",
+					"name" : "Scoreboard_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Scoreboard_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Scoreboard_autogen_timestamp_deps-Debug-595f91b01312d3961b26.json",
+					"name" : "Scoreboard_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "F:/\u0420\u0430\u0431\u043e\u0442\u0430, \u044d\u0434\u0438\u0442\u044b \u0438 \u0443\u0447\u0435\u0431\u0430/\u041f\u043e \u0443\u0440\u043e\u043a\u0430\u043c/dz/Scoreboard/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "F:/\u0420\u0430\u0431\u043e\u0442\u0430, \u044d\u0434\u0438\u0442\u044b \u0438 \u0443\u0447\u0435\u0431\u0430/\u041f\u043e \u0443\u0440\u043e\u043a\u0430\u043c/dz/Scoreboard"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

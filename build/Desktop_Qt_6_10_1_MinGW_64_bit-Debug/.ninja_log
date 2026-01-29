@@ -1,0 +1,14 @@
+# ninja log v6
+3	289	7914257307501707	Scoreboard_autogen/timestamp	9f9a387bf4a146d7
+3	289	7914257307501707	Scoreboard_autogen/mocs_compilation.cpp	9f9a387bf4a146d7
+3	289	7914257307501707	F:/Работа, эдиты и учеба/По урокам/dz/Scoreboard/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Scoreboard_autogen/timestamp	9f9a387bf4a146d7
+3	289	7914257307501707	F:/Работа, эдиты и учеба/По урокам/dz/Scoreboard/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Scoreboard_autogen/mocs_compilation.cpp	9f9a387bf4a146d7
+291	456	7914257307825777	CMakeFiles/Scoreboard.dir/Scoreboard_autogen/mocs_compilation.cpp.obj	ce7d238938083d72
+313	2334	7914257308043182	CMakeFiles/Scoreboard.dir/main.cpp.obj	d686ce334b656bb8
+2336	2853	7914257328275097	Scoreboard.exe	8003d9acd19b6876
+6	83	7914258016714932	Scoreboard_autogen/timestamp	9f9a387bf4a146d7
+6	83	7914258016714932	Scoreboard_autogen/mocs_compilation.cpp	9f9a387bf4a146d7
+6	83	7914258016714932	F:/Работа, эдиты и учеба/По урокам/dz/Scoreboard/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Scoreboard_autogen/timestamp	9f9a387bf4a146d7
+6	83	7914258016714932	F:/Работа, эдиты и учеба/По урокам/dz/Scoreboard/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Scoreboard_autogen/mocs_compilation.cpp	9f9a387bf4a146d7
+83	2142	7914258017484048	CMakeFiles/Scoreboard.dir/main.cpp.obj	d686ce334b656bb8
+2143	2317	7914258038072631	Scoreboard.exe	8003d9acd19b6876
